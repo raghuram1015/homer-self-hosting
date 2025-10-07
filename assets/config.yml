@@ -1,0 +1,44 @@
+---
+# Homepage configuration
+# See https://fontawesome.com/v5/search for icons
+# See https://github.com/walkxcode/dashboard-icons for icons
+
+title: "My Awesome Dashboard"
+subtitle: "Homer"
+logo: "assets/logo.png"
+
+# Quick navigation on the left of the homepage
+links:
+  - name: "GitHub"
+    icon: "fab fa-github"
+    url: "https://github.com/"
+  - name: "Mastodon"
+    icon: "fab fa-mastodon"
+    url: "https://mastodon.social/"
+
+# Services
+# First level array represent a group.
+# Second level array represent a service.
+services:
+  - name: "Applications"
+    icon: "fas fa-cloud"
+    items:
+      - name: "Homer"
+        logo: "assets/tools/homer.png"
+        subtitle: "My Dashboard"
+        tag: "app"
+        url: "#"
+      - name: "Reddit"
+        logo: "assets/tools/reddit.png"
+        subtitle: "Frontpage of the internet"
+        tag: "social"
+        url: "https://www.reddit.com"
+
+  - name: "Network Tools"
+    icon: "fas fa-network-wired"
+    items:
+      - name: "Router"
+        logo: "assets/tools/router.png"
+        subtitle: "Manage my network"
+        tag: "network"
+        url: "http://00.000.0.0"
