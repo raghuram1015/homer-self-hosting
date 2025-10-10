@@ -1,0 +1,15 @@
+:root {
+  --body-background: #282a36;
+  --body-color: #f8f8f2;
+  --title-color: #f8f8f2;
+  --subtitle-color: #bd93f9;
+  --link-color: #f8f8f2;
+  --link-hover-color: #bd93f9;
+  --search-hover-color: #44475a;
+  --card-background: #44475a;
+  --card-border-color: #6272a4;
+  --card-title-color: #f8f8f2;
+  --card-subtitle-color: #f8f8f2;
+  --tag-background: #6272a4;
+  --tag-color: #f8f8f2;
+}
